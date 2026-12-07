@@ -1,0 +1,16 @@
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\bin\Debug\net10.0\ConsoleAppFactorielle.exe
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\bin\Debug\net10.0\ConsoleAppFactorielle.deps.json
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\bin\Debug\net10.0\ConsoleAppFactorielle.runtimeconfig.json
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\bin\Debug\net10.0\ConsoleAppFactorielle.dll
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\bin\Debug\net10.0\ConsoleAppFactorielle.pdb
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleAppFactorielle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleAppFactorielle.AssemblyInfoInputs.cache
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleAppFactorielle.AssemblyInfo.cs
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleAppFactorielle.csproj.CoreCompileInputs.cache
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleAppFactorielle.sourcelink.json
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleAppFactorielle.dll
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\refint\ConsoleAppFactorielle.dll
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleAppFactorielle.pdb
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleAppFactorielle.genruntimeconfig.cache
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ref\ConsoleAppFactorielle.dll
+C:\Users\tfouquet\Documents\Depots-Git\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppFactorielle\ConsoleAppFactorielle\obj\Debug\net10.0\ConsoleA.EB3F96EA.Up2Date
