@@ -2,12 +2,6 @@
 {
     internal class Program
     {
-        static void Main(string[] args)
-        {
-            int[,] gameTab = new int[6, 7];
-            NewGame(gameTab);
-        }
-
         static void NewGame(int[,] tab)
         {
             for (int i = 0; i < tab.GetLength(0); i++)
@@ -33,5 +27,29 @@
                 return ' ';
             }
         }
+        static void DisplayGame(int[,] tab)
+        {
+            Console.WriteLine("+---+---+---+---+---+---+---+");
+            for (int i = 0; i < tab.GetLength(0); i++)
+            {
+                Console.Write("|");
+                for (int j = 0; j < tab.GetLength(1); j++)
+                {
+                    Console.Write("" + PlayerToChar(tab[i, j]) + "  |");
+                }
+                Console.WriteLine();
+                Console.WriteLine("+---+---+---+---+---+---+---+");
+            }
+            Console.WriteLine("  1   2   3   4   5   6   7");
+        }
+        static void Main(string[] args)
+        {
+            int[,] gameTab = new int[6, 7];
+            NewGame(gameTab);
+            PlayerToChar(gameTab[4, 1]);
+            DisplayGame(gameTab);
+        }
+
+       
     }
 }
