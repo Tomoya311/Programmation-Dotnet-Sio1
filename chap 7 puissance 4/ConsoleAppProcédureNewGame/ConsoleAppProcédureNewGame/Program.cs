@@ -42,12 +42,25 @@
             }
             Console.WriteLine("  1   2   3   4   5   6   7");
         }
+
+        static int NextPlayer(int currentPlayer)
+        {
+            if (currentPlayer == 1)
+            {
+                return 2;
+            }
+            else
+            {
+                return 1;
+            }
+        }
         static void Main(string[] args)
         {
             int[,] gameTab = new int[6, 7];
             NewGame(gameTab);
-            PlayerToChar(gameTab[4, 1]);
+            PlayerToChar(1);
             DisplayGame(gameTab);
+            int currentPlayer = NextPlayer(1);
         }
 
        
