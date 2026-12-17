@@ -1,4 +1,4 @@
-﻿namespace ConsoleAppProcédureNewGame
+﻿namespace ConsoleAppPuissance4
 {
     internal class Program
     {
@@ -35,7 +35,7 @@
                 Console.Write("|");
                 for (int j = 0; j < tab.GetLength(1); j++)
                 {
-                    Console.Write("" + PlayerToChar(tab[i, j]) + "  |");
+                    Console.Write(" " + PlayerToChar(tab[i, j]) + " |");
                 }
                 Console.WriteLine();
                 Console.WriteLine("+---+---+---+---+---+---+---+");
@@ -54,13 +54,39 @@
                 return 1;
             }
         }
+
+        static bool IsFull(int[,] tab, int colonne)
+        {
+            for (int i = 0; i < tab.GetLength(0); i++)
+            {
+                if (tab[i, colonne] == 0)
+                {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        static void PlayColumn(int[,] tab, int colonne, int player)
+        {
+            for (int i = tab.GetLength(0) - 1; i >= 0; i--)
+            {
+                if (tab[i, colonne] == 0)
+                {
+                    tab[i, colonne] = player;
+                    break;
+                }
+            }
+        }
         static void Main(string[] args)
         {
             int[,] gameTab = new int[6, 7];
             NewGame(gameTab);
             PlayerToChar(1);
+            gameTab[5, 0] = 2;
             DisplayGame(gameTab);
             int currentPlayer = NextPlayer(1);
+            IsFull(gameTab, 0);
         }
 
        
