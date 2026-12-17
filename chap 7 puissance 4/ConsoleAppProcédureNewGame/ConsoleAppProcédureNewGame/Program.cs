@@ -143,6 +143,10 @@
             }
             return false;
         }
+        static bool Win(int[,] gameTab)
+        {
+            return VerticalAlign(gameTab) || HorizontalAlign(gameTab) || DiagonalAlign(gameTab);
+        }
         static void Main(string[] args)
         {
             int[,] gameTab = new int[6, 7];
@@ -150,12 +154,13 @@
             PlayerToChar(1);
             //gameTab[4, 3] = 2;
             DisplayGame(gameTab);
-            int currentPlayer = NextPlayer(1);
+            int currentPlayer = NextPlayer(2);
             IsFull(gameTab, 0);
             PlayColumn(gameTab, 0, currentPlayer);
             VerticalAlign(gameTab);
             HorizontalAlign(gameTab);
             DiagonalAlign(gameTab);
+            Win(gameTab);
 
             do
             {
@@ -173,7 +178,7 @@
                 }
                 PlayColumn(gameTab, colonne, currentPlayer);
                 DisplayGame(gameTab);
-                if (VerticalAlign(gameTab) || HorizontalAlign(gameTab) || DiagonalAlign(gameTab))
+                if (Win(gameTab))
                 {
                     Console.WriteLine("Félicitations ! Le joueur " + currentPlayer + " a gagné !");
                     break;
