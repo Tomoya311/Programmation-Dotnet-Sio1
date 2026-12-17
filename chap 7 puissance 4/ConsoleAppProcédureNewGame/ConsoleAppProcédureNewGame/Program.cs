@@ -78,15 +78,108 @@
                 }
             }
         }
+
+        static bool VerticalAlign(int[,] gameTab)
+        {
+            for (int i = 0; i < gameTab.GetLength(0) - 3; i++)
+            {
+                for (int j = 0; j < gameTab.GetLength(1); j++)
+                {
+                    if (gameTab[i, j] != 0 &&
+                        gameTab[i, j] == gameTab[i + 1, j] &&
+                        gameTab[i, j] == gameTab[i + 2, j] &&
+                        gameTab[i, j] == gameTab[i + 3, j])
+                    {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+        static bool HorizontalAlign(int[,] gameTab)
+        {
+            for (int i = 0; i < gameTab.GetLength(0); i++)
+            {
+                for (int j = 0; j < gameTab.GetLength(1) - 3; j++)
+                {
+                    if (gameTab[i, j] != 0 &&
+                        gameTab[i, j] == gameTab[i, j + 1] &&
+                        gameTab[i, j] == gameTab[i, j + 2] &&
+                        gameTab[i, j] == gameTab[i, j + 3])
+                    {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+        static bool DiagonalAlign(int[,] gameTab)
+        {
+            for (int i = 0; i < gameTab.GetLength(0) - 3; i++)
+            {
+                for (int j = 0; j < gameTab.GetLength(1) - 3; j++)
+                {
+                    if (gameTab[i, j] != 0 &&
+                        gameTab[i, j] == gameTab[i + 1, j + 1] &&
+                        gameTab[i, j] == gameTab[i + 2, j + 2] &&
+                        gameTab[i, j] == gameTab[i + 3, j + 3])
+                    {
+                        return true;
+                    }
+                }
+            }
+            for (int i = 3; i < gameTab.GetLength(0); i++)
+            {
+                for (int j = 0; j < gameTab.GetLength(1) - 3; j++)
+                {
+                    if (gameTab[i, j] != 0 &&
+                        gameTab[i, j] == gameTab[i - 1, j + 1] &&
+                        gameTab[i, j] == gameTab[i - 2, j + 2] &&
+                        gameTab[i, j] == gameTab[i - 3, j + 3])
+                    {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
         static void Main(string[] args)
         {
             int[,] gameTab = new int[6, 7];
             NewGame(gameTab);
             PlayerToChar(1);
-            gameTab[5, 0] = 2;
+            //gameTab[4, 3] = 2;
             DisplayGame(gameTab);
             int currentPlayer = NextPlayer(1);
             IsFull(gameTab, 0);
+            PlayColumn(gameTab, 0, currentPlayer);
+            VerticalAlign(gameTab);
+            HorizontalAlign(gameTab);
+            DiagonalAlign(gameTab);
+
+            do
+            {
+                Console.WriteLine("Joueur " + currentPlayer + ", choisissez une colonne (1-7) :");
+                int colonne = Convert.ToInt32(Console.ReadLine()) - 1;
+                if (colonne < 0 || colonne >= gameTab.GetLength(1))
+                {
+                    Console.WriteLine("Colonne invalide. Veuillez choisir une colonne entre 1 et 7.");
+                    continue;
+                }
+                if (IsFull(gameTab, colonne))
+                {
+                    Console.WriteLine("Cette colonne est pleine. Veuillez choisir une autre colonne.");
+                    continue;
+                }
+                PlayColumn(gameTab, colonne, currentPlayer);
+                DisplayGame(gameTab);
+                if (VerticalAlign(gameTab) || HorizontalAlign(gameTab) || DiagonalAlign(gameTab))
+                {
+                    Console.WriteLine("Félicitations ! Le joueur " + currentPlayer + " a gagné !");
+                    break;
+                }
+                currentPlayer = NextPlayer(currentPlayer);
+            } while (true);
         }
 
        
